@@ -59,7 +59,8 @@
     <string name="dialog_prepare_zip_message">Préparation préliminaire de la mise à jour</string>
     <string name="dialog_battery_low_title">Batterie faible</string>
     <string name="dialog_battery_low_message_pct">Le niveau de la batterie est trop faible, il faut au moins <xliff:g id="percent_discharging">%1$d</xliff:g>%% de batterie pour continuer, <xliff:g id="percent_charging">%2$d</xliff:g>%% si l\'appareil est en charge.</string>
-    <string name="dialog_scratch_mounted_message"><![CDATA[Veuillez exécuter les commandes suivantes et réessayer la mise à jour :\n
+    <string name="dialog_scratch_mounted_message"><![CDATA[
+        Veuillez exécuter les commandes suivantes et réessayer la mise à jour :\n
         • adb root\n
         • adb enable-verity\n
         • adb reboot
@@ -108,8 +109,8 @@
     <string name="confirm_delete_dialog_title">Supprimer le fichier</string>
     <string name="confirm_delete_dialog_message">Supprimer le fichier de mise à jour sélectionné?</string>
     <string name="apply_update_dialog_title">Appliquer la mise à jour</string>
-    <string name="apply_update_dialog_message">You are about to install <xliff:g id="update_name">%1$s</xliff:g>.\n\nIf you press <xliff:g id="ok">%2$s</xliff:g>, the device will restart itself in recovery mode to install the update.\n\nNote: This feature requires a compatible Recovery or updates will need to be installed manually.</string>
-    <string name="apply_update_dialog_message_ab">You are about to install <xliff:g id="update_name">%1$s</xliff:g>.\n\nIf you press <xliff:g id="ok">%2$s</xliff:g>, the device will begin installing in the background.\n\nOnce completed, you will be prompted to reboot.</string>
+    <string name="apply_update_dialog_message">Vous êtes sur le point d\'installer <xliff:g id="update_name">%1$s</xliff:g>.\n\nSi vous appuyez sur <xliff:g id="ok">%2$s</xliff:g>, l\'appareil redémarrera en mode récupération pour installer la mise à jour.\n\nRemarque : Cette opération nécessite une partition de récupération compatible, sans quoi les mises à jour devront être installées manuellement.</string>
+    <string name="apply_update_dialog_message_ab">Vous êtes sur le point d\'installer <xliff:g id="update_name">%1$s</xliff:g>.\n\nSi vous appuyez sur <xliff:g id="ok">%2$s</xliff:g>, l’appareil commencera l\'installation en arrière-plan.\n\nUne fois celle-ci terminée, il vous sera demandé de redémarrer.</string>
     <string name="cancel_installation_dialog_message">Annuler l\'installation ?</string>
     <string name="label_download_url">Télécharger l\'URL</string>
     <string name="toast_download_url_copied">URL copiée</string>
@@ -131,11 +132,11 @@
         <item quantity="other"><xliff:g id="count">%d</xliff:g> heures restantes</item>
     </plurals>
     <string name="update_over_metered_network_title">Avertissement</string>
-    <string name="update_over_metered_network_message">Vous êtes sur le point de télécharger un package de mise à jour sur un réseau mesuré qui va probablement entraîner une forte utilisation des données. Souhaitez-vous continuer?</string>
+    <string name="update_over_metered_network_message">Vous allez télécharger une mise à jour qui va probablement nécessiter un important volume de données en utilisant un réseau forfaitaire. Souhaitez-vous continuer ?</string>
     <string name="checkbox_metered_network_warning">Ne plus afficher ce message</string>
     <string name="menu_metered_network_warning">Avertissement de réseau forfaitaire</string>
     <string name="blocked_update_dialog_title">Mise à jour bloquée</string>
-    <string name="blocked_update_dialog_message">This update cannot be installed using the updater app.  Please read <xliff:g id="info_url">%1$s</xliff:g> for more information.</string>
+    <string name="blocked_update_dialog_message">Cette mise à jour ne peut pas être installée en utilisant le gestionnaire de mise à jour.  Veuillez lire <xliff:g id="info_url">%1$s</xliff:g> pour plus d’information.</string>
     <string name="export_channel_title">Export terminé</string>
     <string name="new_updates_channel_title">Nouvelles mises à jour</string>
     <string name="ongoing_channel_title">Téléchargements en cours</string>
@@ -153,10 +154,10 @@
     <string name="local_update_import_failure_corrupt">Failed to import: Corrupt file. The ZIP package is invalid or was damaged during download.</string>
     <string name="local_update_import_install">Installer</string>
     <string name="local_update_name">Mise à jour locale</string>
-    <string name="local_update_import_warning_title">Precaution!</string>
+    <string name="local_update_import_warning_title">Attention !</string>
     <string name="local_update_import_warning_message">
-    Performing a local update will overwrite existing partitions, and it cannot restore any sideloaded GApps or packages. 
-    If you have sideloaded packages, it is advised to use recovery sideload instead.
+    Effectuer une mise à jour locale écrasera les partitions existantes, et aucunes GApps ou autres paquets parachargés ne pourront etre restaurés. 
+    Si vous avez des paquets parachargés, il est conseillé d\'utiliser le parachargement de la récupération.
     </string>
     <string name="info_label_android">Android version</string>
     <string name="info_label_build">Build date</string>
