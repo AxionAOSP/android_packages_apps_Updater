@@ -59,10 +59,10 @@
     <string name="dialog_prepare_zip_message">予備更新の準備</string>
     <string name="dialog_battery_low_title">低いバッテリー</string>
     <string name="dialog_battery_low_message_pct">バッテリー残量が不足しています。続行するには<xliff:g id="percent_discharging">%1$d</xliff:g>%%、充電時は<xliff:g id="percent_charging">%2$d</xliff:g>%%のバッテリー残量が必要です。</string>
-    <string name="dialog_scratch_mounted_message"><![CDATA[次のコマンドを実行し、更新を再試行してください：\ n
-        •ADBルート\ n
-        •ADB Enable-Verity \ n
-        •ADB再起動]]></string>
+    <string name="dialog_scratch_mounted_message"><![CDATA[次のコマンドを実行し、更新を再試行してください：\n
+        • adb root\n
+        • adb enable-verity\n
+        • adb reboot]]></string>
     <string name="dialog_scratch_mounted_title">overlayfsに取り付けられた状態で更新をインストールできません</string>
     <string name="reboot">リブート</string>
     <string name="menu_refresh">リフレッシュします</string>
@@ -141,7 +141,7 @@
     <string name="info_dialog_message">Lineageosの更新は、完全なインストールパッケージです。つまり、その間にスキップしたとしても、いつでも最新のアップデートのみをインストールできます。</string>
     <string name="info_dialog_ok">情報をありがとう！</string>
     <string name="local_update_import">ローカルアップデート</string>
-    <string name="local_update_import_progress">ローカルアップデートのインポート\ u2026</string>
+    <string name="local_update_import_progress">ローカルアップデートのインポート\u2026</string>
     <string name="local_update_import_success">%1$sがインポートされました。インストールしますか？</string>
     <string name="local_update_import_failure">ローカルアップデートをインポートできませんでした</string>
     <string name="local_update_import_failure_signature">インポートに失敗しました: 署名が一致しません。このパッケージは現在のシステムとは異なるキーで署名されています。</string>
