@@ -140,7 +140,7 @@
     <string name="new_updates_channel_title">Noves actualitzacions</string>
     <string name="ongoing_channel_title">Baixades en curs</string>
     <string name="update_failed_channel_title">Actualització fallida</string>
-    <string name="complete_channel_title">Completed updates</string>
+    <string name="complete_channel_title">Actualitzacions completades</string>
     <string name="info_dialog_title">Ho sabies?</string>
     <string name="info_dialog_message">Les actualitzacions de LineageOS són paquets d\'instal·lació complets. Açò significa que sempre pots instal·lar únicament l\'última actualització, encara que t\'hagis saltat alguna actualització per entremig.</string>
     <string name="info_dialog_ok">Gràcies per la informació!</string>
@@ -148,9 +148,9 @@
     <string name="local_update_import_progress">S\'està important l\'actualització local\u2026</string>
     <string name="local_update_import_success">S\'ha importat %1$s. Ho voleu instal·lar?</string>
     <string name="local_update_import_failure">No s\'ha pogut importar l\'actualització local</string>
-    <string name="local_update_import_failure_signature">Failed to import: Signature mismatch. This package was signed with a different key than your current system.</string>
-    <string name="local_update_import_failure_io">Failed to import: Out of storage. Please free up some space and try again.</string>
-    <string name="local_update_import_failure_corrupt">Failed to import: Corrupt file. The ZIP package is invalid or was damaged during download.</string>
+    <string name="local_update_import_failure_signature">Hi ha fallat la importació: La firma no coincideix. Aquest paquet va ser firmat amb una clau diferent què el del teu sistema actual.</string>
+    <string name="local_update_import_failure_io">Ha fallat la importació, sis plau lliure espai i prova de nou.</string>
+    <string name="local_update_import_failure_corrupt">Ha fallat la importació: l\'arxiu és corrupte. El paquet ZIP és invàlid o s\'ha espenyat en la descàrrega.</string>
     <string name="local_update_import_install">Instal·la</string>
     <string name="local_update_name">Actualització local</string>
     <string name="local_update_import_warning_title">Precaution!</string>
@@ -168,14 +168,14 @@
     <string name="info_label_speed">Speed</string>
     <string name="info_label_version">Version: %1$s</string>
     <string name="open_beta">Open BETA</string>
-    <string name="check_for_updates">Check for updates</string>
+    <string name="check_for_updates">Revisa les actualitzacions</string>
     <string name="speed_kbps">%1$d KB/s</string>
     <string name="eta_seconds_short">%1$ds</string>
     <string name="no_connection_or_service">No internet connection or service not ready.</string>
     <string name="unable_to_pause">Unable to pause download.</string>
     <string name="notifications_enabled">Notifications enabled</string>
     <string name="notifications_denied">Notifications permission denied</string>
-    <string name="action_retry">Retry</string>
+    <string name="action_retry">Torna a intentar</string>
     <string name="welcome_title">Us donem la benvinguda</string>
     <string name="welcome_message">Tingueu en compte que quan hi ha diverses actualitzacions disponibles, no cal instal·lar actualització a actualització, sempre podeu instal·lar l\'última directament i a continuació, suprimir les actualitzacions antigues de manera segura per alliberar espai.</string>
 </resources>
